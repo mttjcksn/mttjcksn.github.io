@@ -299,7 +299,7 @@ assert(typeof Int32Array != 'undefined' && typeof Float64Array !== 'undefined' &
     wasmMemory = Module['wasmMemory'];
   } else
   {
-    var INITIAL_MEMORY = Module['INITIAL_MEMORY'] || 52428800;legacyModuleProp('INITIAL_MEMORY', 'INITIAL_MEMORY');
+    var INITIAL_MEMORY = Module['INITIAL_MEMORY'] || 104857600;legacyModuleProp('INITIAL_MEMORY', 'INITIAL_MEMORY');
 
     assert(INITIAL_MEMORY >= 20971520, 'INITIAL_MEMORY should be larger than STACK_SIZE, was ' + INITIAL_MEMORY + '! (STACK_SIZE=' + 20971520 + ')');
     wasmMemory = new WebAssembly.Memory({
@@ -880,8 +880,8 @@ function dbg(...args) {
 // === Body ===
 
 var ASM_CONSTS = {
-  62684: ($0, $1) => { let audioContext = emscriptenGetAudioObject($0); let audioWorkletNode = emscriptenGetAudioObject($1); { console.log("Creating input node with sample rate:"); console.log(audioContext.sampleRate); navigator.mediaDevices.getUserMedia({ audio : { deviceId : undefined, echoCancellation : false, noiseSuppression : false, autoGainControl : false, sampleRate : audioContext.sampleRate } }) .then( function(stream) { console.log(stream.getAudioTracks()[0].getConstraints()); let src = Module["audio_src"] = audioContext.createMediaStreamSource(stream); audioContext.resume(); src.connect(audioWorkletNode); audioWorkletNode.connect(audioContext.destination); }, function(err){ console.log("Failed to get mic."); } ); } },  
- 63401: ($0) => { let audioContext = emscriptenGetAudioObject($0); if (audioContext.state == 'running') { audioContext.suspend(); } }
+  199516: ($0, $1) => { let audioContext = emscriptenGetAudioObject($0); let audioWorkletNode = emscriptenGetAudioObject($1); { console.log("Creating input node with sample rate:"); console.log(audioContext.sampleRate); navigator.mediaDevices.getUserMedia({ audio : { deviceId : undefined, echoCancellation : false, noiseSuppression : false, autoGainControl : false, sampleRate : audioContext.sampleRate } }) .then( function(stream) { console.log(stream.getAudioTracks()[0].getConstraints()); let src = Module["audio_src"] = audioContext.createMediaStreamSource(stream); audioContext.resume(); src.connect(audioWorkletNode); audioWorkletNode.connect(audioContext.destination); }, function(err){ console.log("Failed to get mic."); } ); } },  
+ 200233: ($0) => { let audioContext = emscriptenGetAudioObject($0); if (audioContext.state == 'running') { audioContext.suspend(); } }
 };
 function isFirefox() { return navigator.userAgent.indexOf("Firefox") != -1; }
 function isSafari() { return navigator.vendor == "Apple Computer, Inc."; }
@@ -3435,6 +3435,23 @@ function getContextSampleRate(context) { return emscriptenGetAudioObject(context
       });
     };
 
+  
+  
+  var emval_returnValue = (returnType, destructorsRef, handle) => {
+      var destructors = [];
+      var result = returnType['toWireType'](destructors, handle);
+      if (destructors.length) {
+        // void, primitives and any other types w/o destructors don't need to allocate a handle
+        HEAPU32[((destructorsRef)>>2)] = Emval.toHandle(destructors);
+      }
+      return result;
+    };
+  var __emval_as = (handle, returnType, destructorsRef) => {
+      handle = Emval.toValue(handle);
+      returnType = requireRegisteredType(returnType, 'emval::as');
+      return emval_returnValue(returnType, destructorsRef, handle);
+    };
+
   var emval_methodCallers = [];
   
   var __emval_call = (caller, handle, destructorsRef, args) => {
@@ -3462,15 +3479,6 @@ function getContextSampleRate(context) { return emscriptenGetAudioObject(context
   
   var reflectConstruct = Reflect.construct;
   
-  var emval_returnValue = (returnType, destructorsRef, handle) => {
-      var destructors = [];
-      var result = returnType['toWireType'](destructors, handle);
-      if (destructors.length) {
-        // void, primitives and any other types w/o destructors don't need to allocate a handle
-        HEAPU32[((destructorsRef)>>2)] = Emval.toHandle(destructors);
-      }
-      return result;
-    };
   
   var __emval_get_method_caller = (argCount, argTypes, kind) => {
       var types = emval_lookupTypes(argCount, argTypes);
@@ -3517,6 +3525,11 @@ function getContextSampleRate(context) { return emscriptenGetAudioObject(context
       if (handle > 9) {
         emval_handles[handle + 1] += 1;
       }
+    };
+
+  var __emval_not = (object) => {
+      object = Emval.toValue(object);
+      return !object;
     };
 
   
@@ -3660,6 +3673,8 @@ function getContextSampleRate(context) { return emscriptenGetAudioObject(context
         userData
       });
     };
+
+  var _emscripten_date_now = () => Date.now();
 
   var _emscripten_get_now;
       // AudioWorkletGlobalScope does not have performance.now()
@@ -3897,6 +3912,8 @@ var wasmImports = {
   /** @export */
   _embind_register_void: __embind_register_void,
   /** @export */
+  _emval_as: __emval_as,
+  /** @export */
   _emval_call: __emval_call,
   /** @export */
   _emval_decref: __emval_decref,
@@ -3904,6 +3921,8 @@ var wasmImports = {
   _emval_get_method_caller: __emval_get_method_caller,
   /** @export */
   _emval_incref: __emval_incref,
+  /** @export */
+  _emval_not: __emval_not,
   /** @export */
   _emval_run_destructors: __emval_run_destructors,
   /** @export */
@@ -3916,6 +3935,8 @@ var wasmImports = {
   emscripten_create_wasm_audio_worklet_node: _emscripten_create_wasm_audio_worklet_node,
   /** @export */
   emscripten_create_wasm_audio_worklet_processor_async: _emscripten_create_wasm_audio_worklet_processor_async,
+  /** @export */
+  emscripten_date_now: _emscripten_date_now,
   /** @export */
   emscripten_get_now: _emscripten_get_now,
   /** @export */

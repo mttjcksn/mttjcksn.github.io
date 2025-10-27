@@ -1,0 +1,54 @@
+{
+  "wt2/saw.wt2": {
+    "size": 6144,
+    "url": "/resources/wt2/saw.wt2"
+  },
+  "wt2/sin.wt2": {
+    "size": 6144,
+    "url": "/resources/wt2/sin.wt2"
+  },
+  "wt2/sqr.wt2": {
+    "size": 6144,
+    "url": "/resources/wt2/sqr.wt2"
+  },
+  "wt2/tri.wt2": {
+    "size": 6144,
+    "url": "/resources/wt2/tri.wt2"
+  },
+  "ir/bridge.ir": {
+    "size": 428032,
+    "url": "/resources/ir/bridge.ir"
+  },
+  "ir/church.ir": {
+    "size": 1533952,
+    "url": "/resources/ir/church.ir"
+  },
+  "ir/field.ir": {
+    "size": 94208,
+    "url": "/resources/ir/field.ir"
+  },
+  "ir/gallery.ir": {
+    "size": 590848,
+    "url": "/resources/ir/gallery.ir"
+  },
+  "ir/mess.ir": {
+    "size": 609280,
+    "url": "/resources/ir/mess.ir"
+  },
+  "ir/tank.ir": {
+    "size": 304128,
+    "url": "/resources/ir/tank.ir"
+  },
+  "wt3/ggty.wt3": {
+    "size": 131072,
+    "url": "/resources/wt3/ggty.wt3"
+  },
+  "wt3/jawharp.wt3": {
+    "size": 131072,
+    "url": "/resources/wt3/jawharp.wt3"
+  },
+  "wt3/morf.wt3": {
+    "size": 131072,
+    "url": "/resources/wt3/morf.wt3"
+  }
+}
