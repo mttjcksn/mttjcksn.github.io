@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotwire WASM Test</title>
+</head>
+<body>
+    <h1>Hotwire WASM Test</h1>
+    <button id="init-audio">Init Audio</button>
+    <button id="start-audio">Start Audio</button>
+    <div>
+        <label for="param-slider">Param Value:</label>
+        <input id="param-slider" type="range" min="0" max="5000" step="1" value="220">
+    </div>
+    <script src="hotwire-editor.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            hwm().then(mymod => {
+
+            const slider = document.getElementById("param-slider");
+            const initAudioButton = document.getElementById("init-audio");
+            const startAudioButton = document.getElementById("start-audio");
+
+            initAudioButton.addEventListener("click", async () => {
+                try {
+                    await mymod.init();
+                } catch (error) {
+                    console.error("Error initialising audio:", error);
+                }
+            });
+
+            startAudioButton.addEventListener("click", async () => {
+                try {
+                    await mymod.start();
+                } catch (error) {
+                    console.error("Error starting audio:", error);
+                }
+            });
+
+            // Handle slider input
+            slider.addEventListener("input", (event) => {
+                const value = event.target.value;
+                if (mymod.setParam) {
+                    mymod.setParam(0, 0, parseFloat(value));
+                } else {
+                    console.error("WASM setParamValue function not found!");
+                }
+            });
+        });
+        });
+    </script>
+</body>
+</html>

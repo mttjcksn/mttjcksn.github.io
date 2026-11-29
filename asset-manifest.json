@@ -1,4 +1,20 @@
 {
+  "hotwire-editor.html": {
+    "size": 1833,
+    "url": "/resources/hotwire-editor.html"
+  },
+  "ir/eng-rep.ir": {
+    "size": 13312,
+    "url": "/resources/ir/eng-rep.ir"
+  },
+  "ir/metal-tap.ir": {
+    "size": 16384,
+    "url": "/resources/ir/metal-tap.ir"
+  },
+  "ir/tank.ir": {
+    "size": 304128,
+    "url": "/resources/ir/tank.ir"
+  },
   "wt2/saw.wt2": {
     "size": 6144,
     "url": "/resources/wt2/saw.wt2"
@@ -15,29 +31,61 @@
     "size": 6144,
     "url": "/resources/wt2/tri.wt2"
   },
-  "ir/bridge.ir": {
-    "size": 428032,
-    "url": "/resources/ir/bridge.ir"
+  "wav/clap.wav": {
+    "size": 68356,
+    "url": "/resources/wav/clap.wav"
   },
-  "ir/church.ir": {
-    "size": 1533952,
-    "url": "/resources/ir/church.ir"
+  "wav/dink.wav": {
+    "size": 48476,
+    "url": "/resources/wav/dink.wav"
   },
-  "ir/field.ir": {
-    "size": 94208,
-    "url": "/resources/ir/field.ir"
+  "wav/eng-rep.wav": {
+    "size": 3422,
+    "url": "/resources/wav/eng-rep.wav"
   },
-  "ir/gallery.ir": {
-    "size": 590848,
-    "url": "/resources/ir/gallery.ir"
+  "wav/hhc.wav": {
+    "size": 37306,
+    "url": "/resources/wav/hhc.wav"
   },
-  "ir/mess.ir": {
-    "size": 609280,
-    "url": "/resources/ir/mess.ir"
+  "wav/hho.wav": {
+    "size": 83426,
+    "url": "/resources/wav/hho.wav"
   },
-  "ir/tank.ir": {
-    "size": 304128,
-    "url": "/resources/ir/tank.ir"
+  "wav/key2.wav": {
+    "size": 40970,
+    "url": "/resources/wav/key2.wav"
+  },
+  "wav/kick.wav": {
+    "size": 86822,
+    "url": "/resources/wav/kick.wav"
+  },
+  "wav/metal-tap.wav": {
+    "size": 4168,
+    "url": "/resources/wav/metal-tap.wav"
+  },
+  "wav/snare.wav": {
+    "size": 60248,
+    "url": "/resources/wav/snare.wav"
+  },
+  "wav/stab.wav": {
+    "size": 428034,
+    "url": "/resources/wav/stab.wav"
+  },
+  "wav/stab2.wav": {
+    "size": 67580,
+    "url": "/resources/wav/stab2.wav"
+  },
+  "wav/tom.wav": {
+    "size": 67692,
+    "url": "/resources/wav/tom.wav"
+  },
+  "wav/tom2.wav": {
+    "size": 68024,
+    "url": "/resources/wav/tom2.wav"
+  },
+  "wav/wood.wav": {
+    "size": 47252,
+    "url": "/resources/wav/wood.wav"
   },
   "wt3/ggty.wt3": {
     "size": 131072,
