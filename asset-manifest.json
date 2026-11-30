@@ -23,22 +23,6 @@
     "size": 304128,
     "url": "/resources/ir/tank.ir"
   },
-  "wt2/saw.wt2": {
-    "size": 6144,
-    "url": "/resources/wt2/saw.wt2"
-  },
-  "wt2/sin.wt2": {
-    "size": 6144,
-    "url": "/resources/wt2/sin.wt2"
-  },
-  "wt2/sqr.wt2": {
-    "size": 6144,
-    "url": "/resources/wt2/sqr.wt2"
-  },
-  "wt2/tri.wt2": {
-    "size": 6144,
-    "url": "/resources/wt2/tri.wt2"
-  },
   "wav/clap.wav": {
     "size": 68356,
     "url": "/resources/wav/clap.wav"
@@ -95,6 +79,10 @@
     "size": 47252,
     "url": "/resources/wav/wood.wav"
   },
+  "wt3/chip.wt3": {
+    "size": 131072,
+    "url": "/resources/wt3/chip.wt3"
+  },
   "wt3/ggty.wt3": {
     "size": 131072,
     "url": "/resources/wt3/ggty.wt3"
@@ -106,5 +94,25 @@
   "wt3/morf.wt3": {
     "size": 131072,
     "url": "/resources/wt3/morf.wt3"
+  },
+  "wt3/nes.wt3": {
+    "size": 131072,
+    "url": "/resources/wt3/nes.wt3"
+  },
+  "wt2/saw.wt2": {
+    "size": 6144,
+    "url": "/resources/wt2/saw.wt2"
+  },
+  "wt2/sin.wt2": {
+    "size": 6144,
+    "url": "/resources/wt2/sin.wt2"
+  },
+  "wt2/sqr.wt2": {
+    "size": 6144,
+    "url": "/resources/wt2/sqr.wt2"
+  },
+  "wt2/tri.wt2": {
+    "size": 6144,
+    "url": "/resources/wt2/tri.wt2"
   }
 }
