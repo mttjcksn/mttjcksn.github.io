@@ -3,6 +3,14 @@
     "size": 1833,
     "url": "/resources/hotwire-editor.html"
   },
+  "ir/breath-in.ir": {
+    "size": 32768,
+    "url": "/resources/ir/breath-in.ir"
+  },
+  "ir/breath-out.ir": {
+    "size": 32768,
+    "url": "/resources/ir/breath-out.ir"
+  },
   "ir/eng-rep.ir": {
     "size": 13312,
     "url": "/resources/ir/eng-rep.ir"
